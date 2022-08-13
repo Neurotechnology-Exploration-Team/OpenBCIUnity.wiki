@@ -1,0 +1,7 @@
+- Make sure you have pulled/merged all changes
+- PR dev branch into main
+- In Unity, left click the OpenBCIReader folder, then go to Assets / Export Package
+- Uncheck "Include Dependencies"
+- Export the package with the name openbcireadervx.x.x where x.x.x is the new version number
+- Add the exported package, the .gitignore from the top level of this repository, and the brainflow.dll from the top level of this repository to a zip folder
+- Upload the zip folder as the binary to a new release in Github with the same version number
